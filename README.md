@@ -11,14 +11,14 @@ Azure that are **secure by default, and cheap to run.**
 
 ---
 
-## In plain terms
+## 📝 In plain terms
 
 Every project below solves a real business problem: staying online when a data center fails, keeping
 patient and payroll data private, connecting two cloud providers safely, shipping software without
 shipping vulnerabilities. Each repository opens with a **2-minute plain-language summary** for
 hiring managers, followed by the technical depth engineers look for.
 
-## Start here, by role
+## 📍 Start here, by role
 
 | If you're hiring a… | Look at these first |
 |---|---|
@@ -27,7 +27,7 @@ hiring managers, followed by the technical depth engineers look for.
 | **Cloud DevOps / Platform Engineer** | [EKS DevSecOps pipeline](https://github.com/Monkmode-tech/eks-devsecops-pipeline) · [Event-driven timesheet](https://github.com/Monkmode-tech/serverless-event-driven-timesheet) · [Multi-region DR](https://github.com/Monkmode-tech/aws-multi-region-dr) |
 | **Cloud Security / Security Engineer** | [Security guardrails & detection](https://github.com/Monkmode-tech/aws-security-guardrails-detection) · [EKS DevSecOps pipeline](https://github.com/Monkmode-tech/eks-devsecops-pipeline) · [Secure three-tier platform](https://github.com/Monkmode-tech/aws-secure-three-tier-platform) |
 
-## Projects
+## 📁 Projects
 
 | Project | The business problem it solves | Highlights |
 |---|---|---|
@@ -43,7 +43,7 @@ hiring managers, followed by the technical depth engineers look for.
 
 - **Security is the default.** Keyless CI (OIDC), customer-managed keys, least-privilege roles, and
   every scanner exception justified in writing.
-- **Cost is a design input.** Every repository documents its monthly cost; serverless designs run for a few dollars a month.
+- **Cost is a design input.** Every repository documents what it costs to run; serverless designs run for a few dollars a month.
 - **Fix, don't suppress.** When my own pipeline's scanner found vulnerabilities, I upgraded the
   framework (Spring Boot 3.5 → 4.0) rather than adding an ignore rule.
 - **Write it down.** Runbooks, architecture decision records and honest "what I'd do differently" sections.
