@@ -1,10 +1,12 @@
 # Hi, I'm Caleb Tetteh 👋
 
-**Cloud & security engineer.** Software Engineer at Verizon · M.S. Cloud Computing (UMGC, May 2026) · B.S. Computer Science (Georgia Tech)
+**Cloud Engineer. Cloud Solutions Architect · Fullstack Engineer at Verizon Communications Inc · M.S. Cloud Computing (UMGC, May 2027) · B.S. Computer Science (Georgia Tech)**
 
-At Verizon I build the AWS microservices behind the **Verizon Family app**: real-time messaging and
-location notifications with a **99.99% delivery success rate**, and Lambda services answering in
-**under 100 ms** for 2 million users. In this portfolio I design and build cloud systems on AWS and
+I'm a cloud-focused full stack engineer who builds reliable scalable systems, protect sensitive data, and keep costs predictable.
+  
+For over two years, I've worked across both sides of the **Verizon Family app**: the native Android client and the AWS microservices behind it. On the backend, I've delivered real-time messaging and pet-tracking services with **99.99% notification delivery success** and upsell promotion tile service that responds in **under 80 milliseconds**. On Android, I helped raise the app to a **99.99% crash-free rate** and built in-app analytics that improved user retention.
+  
+Beyond work, as requirements for my ongoing M.S. in Cloud Computing at the University of Maryland Global Campus, I design and deploy resilient cloud infrastructures on AWS and Azure using Terraform. In this portfolio I design and build cloud systems on AWS and
 Azure that are **secure by default, cheap to run, and proven with evidence**: measured recovery
 times, load tests, attack simulations, and cost per request.
 
@@ -49,7 +51,7 @@ hiring managers, followed by the technical depth engineers look for.
   framework (Spring Boot 3.5 → 4.0) rather than adding an ignore rule.
 - **Write it down.** Runbooks, architecture decision records and honest "what I'd do differently" sections.
 
-## Tools I use
+## 🛠️ Tools I use
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
@@ -73,36 +75,61 @@ hiring managers, followed by the technical depth engineers look for.
 DynamoDB, RDS, S3, KMS, IAM/Identity Center, Cognito, CloudTrail, GuardDuty, Security Hub, Config, AWS Backup, CloudWatch, X-Ray
 · **Azure:** VNet, VPN Gateway, NSG, Entra ID · **Security:** Trivy, checkov, tflint, gitleaks, CodeQL, cosign, Kyverno
 
-## Certifications
+## 📜 Certifications
 
 Preparing, in this order: **AWS Solutions Architect – Associate** → **HashiCorp Terraform Associate** →
 **AWS Security – Specialty**. Each project's README maps its work to the exam domains it exercises.
 
-## Experience
+## 💼 Experience
 
-**Software Engineer, Galileo team · Verizon** (June 2024 – present)
-- Build and optimize the microservices that are opening the **Verizon Family app** to non-Verizon
-  customers, a user base projected to grow from 2 million to 26 million by the end of 2026.
-- Lead engineering of **real-time messaging and pet-tracking notifications** on AWS and PubNub:
-  low latency, high throughput, **99.99% delivery success**.
-- Architected a high-concurrency targeting service (**Node.js, AWS Lambda, MongoDB, CDN**) that
-  serves personalized promotion tiles to 2 million users in **under 100 ms**.
-- Built **Splunk dashboards and automated alerts** for real-time failure detection, and improve
-  latency with asynchronous processing and caching.
+### Fullstack Engineer · Verizon (Galileo Team)
+*June 2024 – Present*
 
-**Cloud Engineer Intern · ATPCO** (Dec 2023 – Jun 2024): EC2 hosting, GitHub Actions CI/CD,
-Flask + React analytics dashboards, and Pytest suites that cut post-deployment issues by over 90%.
+- Build AWS microservices and native Android features for the **Verizon Family app**, which serves **2M users** and is projected to reach **26M by end of 2027** as the app opens up to people who aren't Verizon customers
+- Led real-time messaging and pet-tracking features on AWS and PubNub with **99.99% notification delivery**
+- Architected a high-concurrency Node.js + AWS Lambda targeting service that serves promotion tiles to 2M users in **under 80 ms**
+- Raised app stability to a **99.9% crash-free rate** and cut time to fix critical errors by **40%** by integrating the Luciq SDK
+- Integrated Localytics analytics for targeted in-app campaigns that improved **user retention by 15%**
+- Built real-time Splunk dashboards and automated alerts for failure detection in production and non-production environments
 
-**Software Engineer Intern · Strava** (Summer 2023): monolith-to-microservices migration;
-automated employee on/offboarding from 10 minutes to under 20 seconds (Scala, GraphQL, Kubernetes,
-Prometheus/Grafana).
+`AWS Lambda` `DynamoDB` `Node.js` `Spring Boot` `Kotlin` `Android` `MongoDB` `PubNub` `Splunk`
 
-**Software Engineer Intern · Honeywell Aerospace** (Fall 2022): containerized releases to Kubernetes,
-and NestJS performance improved by over 50%.
+---
+
+### Cloud Engineer Intern · ATPCO
+*December 2023 – June 2024*
+
+- Sped up releases for internal teams by hosting on Amazon EC2 and automating CI/CD with **GitHub Actions**
+- Reduced post-deployment issues by **over 90%** with Pytest unit and integration test suites
+- Delivered React + Flask analytics dashboards on the GitHub Copilot REST APIs, fed by scheduled Python pipelines, so leadership could optimize Copilot license allocation
+
+`AWS EC2` `GitHub Actions` `Python` `Flask` `React` `Linux`
+
+---
+
+### Software Engineer Intern · Strava (API & Platform Team)
+*June – August 2023*
+
+- Cut employee onboarding and offboarding from **10 minutes to under 20 seconds** with new microservice functionality and a React frontend over GraphQL
+- Helped migrate monolith logic into microservices by breaking requirements into independent, trackable tasks
+- Monitored service health and deployments with Prometheus and Grafana for early failure detection
+
+`Scala` `GraphQL` `React` `Docker` `Kubernetes` `AWS` `Prometheus` `Grafana`
+
+---
+
+### Software Engineer Intern · Honeywell (Connected Aero & Defense)
+*August – December 2022*
+
+- Improved NestJS backend performance by **over 50%** through optimization and defect resolution, verified with benchmarking
+- Reduced user support inquiries by **40%** by changing APIs to exclude inactive vehicles from search results
+- Containerized applications with Docker and deployed them to Kubernetes for consistency across production and non-production environments
+
+`TypeScript` `NestJS` `React` `Docker` `Kubernetes` `SQL` `AWS`
 
 ## Education
 
-- **M.S. Cloud Computing**, University of Maryland Global Campus (May 2026). The projects above grew out of this coursework.
+- **M.S. Cloud Computing**, University of Maryland Global Campus (May 2027). The projects above grew out of this coursework.
 - **B.S. Computer Science**, Georgia Institute of Technology (May 2024)
 
 📫 tettehcaleb@gmail.com · [LinkedIn](https://linkedin.com/in/calebtetteh/)
