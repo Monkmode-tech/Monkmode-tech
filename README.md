@@ -4,10 +4,9 @@
 
 I'm a cloud-focused full stack engineer who builds reliable, scalable systems that protect sensitive data and keep costs predictable.
   
-For over two years, I've worked across both sides of the **Verizon Family app**: the native Android client and the AWS microservices behind it. On the backend, I've delivered real-time messaging and pet-tracking services with **99.99% notification delivery success** and upsell promotion carousel services that responds in **under 80 milliseconds**. On Android, I helped raise the app to a **99.99% crash-free rate** and built in-app analytics that improved user retention.
+For over two years, I've worked across both sides of the **Verizon Family app**: the native Android client and the AWS microservices behind it. On the backend, I've delivered real-time messaging and pet-tracking services with **99.99% notification delivery success** and an upsell promotion service that responds in **under 80 milliseconds**. On Android, I helped raise the app to a **99.99% crash-free rate** and built in-app analytics that improved user retention by 15%.
   
-Beyond work, as requirements for my ongoing M.S. in Cloud Computing at UMGC, I design and deploy resilient cloud infrastructures on AWS and Azure using Terraform. In this portfolio I design and build cloud systems on AWS and
-Azure that are **secure by default, and cheap to run.**
+Through my M.S. in Cloud Computing at UMGC, I design and deploy resilient cloud infrastructures on AWS and Azure using Terraform. In this portfolio I design and build cloud systems on AWS and Azure that are **secure by default, and cheap to run.**
 
 ---
 
