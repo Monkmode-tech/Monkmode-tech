@@ -78,10 +78,12 @@ Preparing, in this order: **AWS Solutions Architect – Associate** → **HashiC
 
 ## 💼 Experience
 
+*Full details are in my resume, available on request: tettehcaleb@gmail.com*
+
 ### Fullstack Engineer · Verizon (Galileo Team)
 *June 2024 – Present*
 
-`Amazon Lambda` `Amazon SQS` `Amazon SNS` `Amazon Kinesis` `Amazon EC2` `Amazon DynamoDB` `Node.js` `Spring Boot` `Kotlin` `Android` `MongoDB` `PubNub` `Splunk` `MySQL` `JavaScript` 
+`AWS Lambda` `Amazon SQS` `Amazon SNS` `Amazon Kinesis` `Amazon EC2` `Amazon DynamoDB` `Node.js` `Spring Boot` `Kotlin` `Android` `MongoDB` `PubNub` `Splunk` `MySQL` `JavaScript` 
 
 ---
 
