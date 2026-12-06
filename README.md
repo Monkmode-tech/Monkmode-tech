@@ -67,9 +67,52 @@ hiring managers, followed by the technical depth engineers look for.
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
 
-**AWS:** VPC, Site-to-Site VPN, Route 53, ECS/Fargate, EKS, Lambda, API Gateway, Step Functions, EventBridge, SQS/SNS,
-DynamoDB, RDS, S3, KMS, IAM/Identity Center, Cognito, CloudTrail, GuardDuty, Security Hub, Config, AWS Backup, CloudWatch, X-Ray
-· **Azure:** VNet, VPN Gateway, NSG, Entra ID · **Security:** Trivy, checkov, tflint, gitleaks, CodeQL, cosign, Kyverno
+**AWS services**
+
+<table>
+  <tr>
+    <td align="center" width="100"><img src="assets/aws-icons/lambda.svg" width="48" height="48" alt="Lambda"><br><sub>Lambda</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/ec2.svg" width="48" height="48" alt="EC2"><br><sub>EC2</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/ecs.svg" width="48" height="48" alt="ECS"><br><sub>ECS</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/fargate.svg" width="48" height="48" alt="Fargate"><br><sub>Fargate</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/eks.svg" width="48" height="48" alt="EKS"><br><sub>EKS</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/vpc.svg" width="48" height="48" alt="VPC"><br><sub>VPC</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="100"><img src="assets/aws-icons/elb.svg" width="48" height="48" alt="Elastic Load Balancing"><br><sub>Elastic Load Balancing</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/route53.svg" width="48" height="48" alt="Route 53"><br><sub>Route 53</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/api-gateway.svg" width="48" height="48" alt="API Gateway"><br><sub>API Gateway</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/site-to-site-vpn.svg" width="48" height="48" alt="Site-to-Site VPN"><br><sub>Site-to-Site VPN</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/eventbridge.svg" width="48" height="48" alt="EventBridge"><br><sub>EventBridge</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/step-functions.svg" width="48" height="48" alt="Step Functions"><br><sub>Step Functions</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="100"><img src="assets/aws-icons/sqs.svg" width="48" height="48" alt="SQS"><br><sub>SQS</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/sns.svg" width="48" height="48" alt="SNS"><br><sub>SNS</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/kinesis.svg" width="48" height="48" alt="Kinesis"><br><sub>Kinesis</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/dynamodb.svg" width="48" height="48" alt="DynamoDB"><br><sub>DynamoDB</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/rds.svg" width="48" height="48" alt="RDS"><br><sub>RDS</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/s3.svg" width="48" height="48" alt="S3"><br><sub>S3</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="100"><img src="assets/aws-icons/backup.svg" width="48" height="48" alt="AWS Backup"><br><sub>AWS Backup</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/iam.svg" width="48" height="48" alt="IAM"><br><sub>IAM</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/iam-identity-center.svg" width="48" height="48" alt="IAM Identity Center"><br><sub>IAM Identity Center</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/cognito.svg" width="48" height="48" alt="Cognito"><br><sub>Cognito</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/kms.svg" width="48" height="48" alt="KMS"><br><sub>KMS</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/waf.svg" width="48" height="48" alt="WAF"><br><sub>WAF</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="100"><img src="assets/aws-icons/guardduty.svg" width="48" height="48" alt="GuardDuty"><br><sub>GuardDuty</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/security-hub.svg" width="48" height="48" alt="Security Hub"><br><sub>Security Hub</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/cloudtrail.svg" width="48" height="48" alt="CloudTrail"><br><sub>CloudTrail</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/config.svg" width="48" height="48" alt="Config"><br><sub>Config</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/cloudwatch.svg" width="48" height="48" alt="CloudWatch"><br><sub>CloudWatch</sub></td>
+    <td align="center" width="100"><img src="assets/aws-icons/x-ray.svg" width="48" height="48" alt="X-Ray"><br><sub>X-Ray</sub></td>
+  </tr>
+</table>
+
+**Azure:** VNet, VPN Gateway, NSG, Entra ID · **Security:** Trivy, checkov, tflint, gitleaks, CodeQL, cosign, Kyverno
 
 ## 📜 Certifications
 
